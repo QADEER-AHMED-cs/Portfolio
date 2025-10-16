@@ -34,13 +34,14 @@ export function Navigation({ activeSection }: NavigationProps) {
   };
 
   return (
-    <motion.nav 
-      initial={{ y: -50 }}
-      animate={{ y: 0 }}
-      transition={{ duration: 0.3 }}
-      className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md border-b border-border"
-    >
-      <div className="container mx-auto px-6 py-4">
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            className="flex flex-col md:flex-row items-start md:items-center text-lg md:text-xl font-semibold"
+          >
+            <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent mr-2">Qadeer</span>
+            <span className="text-muted-foreground text-sm md:text-base ml-1">Ahmed</span>
+          </motion.div>
         <div className="flex justify-between items-center">
           {/* Logo */}
           <motion.div 
@@ -74,6 +75,7 @@ export function Navigation({ activeSection }: NavigationProps) {
               size="icon"
               onClick={toggleTheme}
               data-testid="theme-toggle"
+              className={`transform transition-transform duration-500 ${theme === "dark" ? "rotate-90" : "rotate-0"}`}
             >
               {theme === "dark" ? (
                 <Sun className="h-5 w-5" />
@@ -81,6 +83,18 @@ export function Navigation({ activeSection }: NavigationProps) {
                 <Moon className="h-5 w-5" />
               )}
             </Button>
+
+            {/* Resume / External Link */}
+            <a
+              href="https://github.com/QADEER-AHMED-cs"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open GitHub profile"
+            >
+              <Button size="sm" className="hidden sm:inline-flex">
+                Resume
+              </Button>
+            </a>
 
             {/* Mobile Menu Button */}
             <Button
