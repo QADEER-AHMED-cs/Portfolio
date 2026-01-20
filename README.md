@@ -1,116 +1,98 @@
-# 🚀 Qadeer Ahmed - Personal Portfolio Website
+# 🚀 Qadeer Ahmed - Personal Portfolio
 
-A modern, responsive, and feature-rich personal portfolio website built with React, TypeScript, and Express.js. This portfolio showcases skills in AI development, web development, mobile app development, data analysis, and software engineering.
+[![GitHub followers](https://img.shields.io/github/followers/QADEER-AHMED-cs?style=social)](https://github.com/QADEER-AHMED-cs)
+[![GitHub stars](https://img.shields.io/github/stars/QADEER-AHMED-cs?style=social)](https://github.com/QADEER-AHMED-cs)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Qadeer%20Ahmed-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/qadeer-ahmed-24310627b)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+
+> **A modern, responsive, and feature-rich personal portfolio website** built with **React, TypeScript & Express.js**.  
+> Showcasing skills in **AI Development, Web & Mobile App Development, Data Analysis, and Software Engineering**.
+
+---
 
 ## 📋 Table of Contents
 
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [Installation & Setup](#installation--setup)
-- [Development](#development)
-- [Deployment](#deployment)
-- [API Documentation](#api-documentation)
-- [Component Documentation](#component-documentation)
-- [Customization Guide](#customization-guide)
-- [Troubleshooting](#troubleshooting)
-- [Contributing](#contributing)
-- [License](#license)
+- [✨ Features](#-features)
+- [🛠 Tech Stack](#-tech-stack)
+- [📁 Project Structure](#-project-structure)
+- [⚡ Installation & Setup](#-installation--setup)
+- [🚀 Development & Deployment](#-development--deployment)
+- [📡 API Documentation](#-api-documentation)
+- [🧩 Components](#-component-documentation)
+- [🎨 Customization Guide](#-customization-guide)
+- [🐛 Troubleshooting](#-troubleshooting)
+- [📈 Performance & Security](#-performance--security)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
+- [👨‍💻 Author](#-author)
+- [🙏 Acknowledgments](#-acknowledgments)
+
+---
 
 ## ✨ Features
 
 ### 🎨 Design & UI
-- **Responsive Design**: Works seamlessly on desktop, tablet, and mobile devices
-- **Dark/Light Mode**: Toggle between themes with persistent preference storage
-- **Modern Animations**: Smooth transitions using Framer Motion
-- **Professional Aesthetics**: Clean, classy design with subtle gradients
-- **Interactive Elements**: Hover effects, floating animations, and micro-interactions
+- **Responsive Design**: Works seamlessly on desktop, tablet & mobile devices  
+- **Dark/Light Mode**: Toggle themes with persistent storage 🌙☀️  
+- **Modern Animations**: Smooth transitions via Framer Motion  
+- **Professional Aesthetics**: Clean, classy design with subtle gradients  
+- **Interactive Elements**: Hover effects, floating animations & micro-interactions ✨
 
 ### 📱 Sections
-- **Hero Section**: Animated typing effect with rotating job titles
-- **About Section**: Personal introduction with downloadable CV functionality
-- **Skills Section**: Categorized skills with animated progress bars
-- **Projects Section**: Featured projects with detailed modal views
-- **Experience Timeline**: Education and work experience showcase
-- **Contact Form**: Functional contact form with email integration
+- **Hero Section**: Animated typing effect with rotating job titles  
+- **About Section**: Personal intro with downloadable CV 📄  
+- **Skills Section**: Categorized skills with animated progress bars 📊  
+- **Projects Section**: Featured projects with modal views 💻  
+- **Experience Timeline**: Education & work experience ⏳  
+- **Contact Form**: Functional with email integration ✉️  
 
 ### 🔧 Technical Features
-- **TypeScript**: Full type safety across frontend and backend
-- **Form Validation**: Zod schema validation for contact forms
-- **Email Integration**: Nodemailer for contact form submissions
-- **SEO Optimized**: Meta tags and structured data
-- **Performance Optimized**: Fast loading with optimized animations
-- **Accessibility**: WCAG compliant with proper ARIA labels
+- **TypeScript**: Full type safety across frontend & backend  
+- **Form Validation**: Zod schema for contact forms ✅  
+- **Email Integration**: Nodemailer for submissions  
+- **SEO Optimized**: Meta tags & structured data  
+- **Performance Optimized**: Fast loading & smooth animations ⚡  
+- **Accessibility**: WCAG compliant with proper ARIA labels  
+
+---
 
 ## 🛠 Tech Stack
 
 ### Frontend
-- **React 18**: Modern React with hooks and functional components
-- **TypeScript**: Type-safe development
-- **Vite**: Fast build tool and development server
-- **TailwindCSS**: Utility-first CSS framework
-- **Framer Motion**: Animation library
-- **Radix UI**: Accessible component primitives
-- **shadcn/ui**: Beautiful, customizable UI components
-- **React Hook Form**: Efficient form management
-- **TanStack Query**: Server state management
-- **Wouter**: Lightweight routing
+![React](https://img.shields.io/badge/React-18-blue?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-4.9-blue?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-4.3-purple?logo=vite&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.3-blue?logo=tailwind-css&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/FramerMotion-7-pink)
+![Radix UI](https://img.shields.io/badge/Radix_UI-000?logo=data:image/png;base64)
+![shadcn/ui](https://img.shields.io/badge/shadcn_ui-FF69B4?logo=data:image/png;base64)
 
 ### Backend
-- **Node.js**: Runtime environment
-- **Express.js**: Web framework
-- **TypeScript**: Server-side type safety
-- **Nodemailer**: Email sending functionality
-- **Zod**: Schema validation
-- **Drizzle ORM**: Type-safe database operations
+![Node.js](https://img.shields.io/badge/Node.js-18-green?logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-4.18-black)
+![Nodemailer](https://img.shields.io/badge/Nodemailer-red)
+![Zod](https://img.shields.io/badge/Zod-1.25-orange)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-blue)
 
 ### Development Tools
-- **ESBuild**: Fast JavaScript bundler
-- **PostCSS**: CSS processing
-- **Autoprefixer**: CSS vendor prefixing
-- **Hot Module Replacement**: Fast development workflow
+![ESBuild](https://img.shields.io/badge/ESBuild-0.17-purple)
+![PostCSS](https://img.shields.io/badge/PostCSS-8.4-pink)
+![Autoprefixer](https://img.shields.io/badge/Autoprefixer-10.4-orange)
+![HMR](https://img.shields.io/badge/HMR-fast-yellow)
+
+---
 
 ## 📁 Project Structure
-
-```
+```text
 portfolio-website/
-├── client/                          # Frontend React application
-│   ├── src/
-│   │   ├── components/              # Reusable React components
-│   │   │   ├── ui/                  # shadcn/ui components
-│   │   │   ├── sections/            # Page sections
-│   │   │   │   ├── hero.tsx         # Hero section with typing animation
-│   │   │   │   ├── about.tsx        # About section
-│   │   │   │   ├── skills.tsx       # Skills with progress bars
-│   │   │   │   ├── projects.tsx     # Projects showcase
-│   │   │   │   ├── experience.tsx   # Experience timeline
-│   │   │   │   └── contact.tsx      # Contact form
-│   │   │   ├── navigation.tsx       # Main navigation component
-│   │   │   ├── project-modal.tsx    # Project detail modal
-│   │   │   └── theme-provider.tsx   # Theme context provider
-│   │   ├── pages/                   # Page components
-│   │   │   └── portfolio.tsx        # Main portfolio page
-│   │   ├── hooks/                   # Custom React hooks
-│   │   │   └── use-toast.tsx        # Toast notification hook
-│   │   ├── lib/                     # Utility libraries
-│   │   │   ├── utils.ts             # Utility functions
-│   │   │   └── queryClient.ts       # API client setup
-│   │   ├── App.tsx                  # Main App component
-│   │   ├── main.tsx                 # Application entry point
-│   │   └── index.css                # Global styles and CSS variables
-├── server/                          # Backend Express application
-│   ├── routes.ts                    # API route definitions
-│   ├── storage.ts                   # In-memory data storage
-│   ├── index.ts                     # Server entry point
-│   └── vite.ts                      # Vite integration
-├── shared/                          # Shared code between client/server
-│   └── schema.ts                    # Zod schemas and types
-├── package.json                     # Dependencies and scripts
-├── tsconfig.json                    # TypeScript configuration
-├── tailwind.config.ts               # TailwindCSS configuration
-├── vite.config.ts                   # Vite build configuration
-├── postcss.config.js               # PostCSS configuration
-└── README.md                        # Project documentation
+├── client/          # Frontend React application
+├── server/          # Backend Express server
+├── shared/          # Shared code & schemas
+├── package.json
+├── tsconfig.json
+├── tailwind.config.ts
+└── README.md
+
 ```
 
 ## ⚡ Installation & Setup
